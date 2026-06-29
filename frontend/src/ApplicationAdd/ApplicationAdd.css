@@ -1,0 +1,7 @@
+.application-add{
+    position: fixed;
+    bottom: 75px;
+    right: 15px;
+    display: flex;
+    flex-direction: column;
+}
